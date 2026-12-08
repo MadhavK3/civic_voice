@@ -168,3 +168,12 @@ Distributed under the MIT License.
 <div align="center">
   <i>Built for Bharat: empowering every citizen, one voice at a time.</i>
 </div>
+
+## 👥 Team
+
+**Team Hustlers**
+
+- **Madhav Khobare**
+- **Om Bharambe**
+- **Sidhant Mattoo**
+- **Atharva Lokhande**
